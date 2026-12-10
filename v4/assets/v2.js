@@ -36,8 +36,8 @@
       order.forEach(function (c) { grid.appendChild(c); });
       if (resultLine) {
         resultLine.textContent = shown === cards.length
-          ? cards.length + " products"
-          : shown + " of " + cards.length + " products";
+          ? cards.length + " items"
+          : shown + " of " + cards.length + " items";
       }
       if (empty) { empty.hidden = shown > 0; }
     }
