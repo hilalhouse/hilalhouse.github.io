@@ -64,7 +64,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.0
 
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
 
-.brand-mark { border-radius: 50%; }
+.brand-mark { width: auto; height: 42px; }
 
 .brand-name {
   font-family: var(--display);
@@ -149,7 +149,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.0
 
 .hero-inner { max-width: 720px; }
 
-.hero-mark { margin: 0 auto 18px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(231, 201, 131, 0.35); }
+.hero-mark { margin: 0 auto 18px; width: auto; height: 88px; }
 
 .hero-eyebrow {
   margin: 0 0 10px;

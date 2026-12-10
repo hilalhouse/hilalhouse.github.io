@@ -71,9 +71,8 @@ a { color: var(--green); }
 }
 
 .brand-mark {
-  width: 40px;
+  width: auto;
   height: 40px;
-  border-radius: 50%;
 }
 
 .brand-name {
@@ -452,7 +451,6 @@ a:focus-visible, .btn:focus-visible {
   white-space: nowrap;
 }
 
-.footer-brand img { border-radius: 50%; }
 
 .footer-nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 15px; }
 
