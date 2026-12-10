@@ -646,3 +646,29 @@ a:focus-visible, .btn:focus-visible {
   .qa summary { font-size: 17px; padding: 18px 0; }
   .social-link { min-height: 48px; }
 }
+
+/* ---------- plain product card (no image) ---------- */
+.card-plain {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  min-height: 220px;
+  padding: 28px 22px;
+  background: var(--green);
+  color: var(--cream);
+  text-align: center;
+}
+.card-plain .plain-name {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+.card-plain .plain-meta {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  letter-spacing: 0.04em;
+  color: #D8CFB8;
+}
