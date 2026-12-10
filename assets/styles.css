@@ -597,3 +597,34 @@ a:focus-visible, .btn:focus-visible {
 .explore { padding: 8px 0 56px; }
 .explore .section-title { margin-bottom: 10px; }
 .explore p { margin: 0 0 18px; font-size: 16px; color: #33453F; }
+
+/* ---------- FAQ ---------- */
+.faq { padding: 8px 0 56px; }
+.faq-list { display: grid; gap: 10px; max-width: 820px; }
+.qa {
+  background: #FFFDF8;
+  border: 1px solid var(--gold-line);
+  border-radius: 14px;
+  padding: 0 18px;
+}
+.qa summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 15px 0;
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--green);
+}
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary::after {
+  content: "+";
+  float: right;
+  color: var(--gold);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1;
+}
+.qa[open] summary::after { content: "–"; }
+.qa-body { padding: 0 0 16px; }
+.qa-body p { margin: 0; font-size: 15.5px; color: #33453F; }
+.qa-body a { color: var(--green); }
