@@ -542,3 +542,58 @@ a:focus-visible, .btn:focus-visible {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- brand copy blocks (Dec 2026) ---------- */
+.collections {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.collections li { margin: 0; }
+.collections a {
+  display: inline-block;
+  padding: 9px 16px;
+  border: 1px solid var(--gold-line);
+  border-radius: 999px;
+  background: #FFFDF8;
+  color: var(--green);
+  font-size: 14.5px;
+  text-decoration: none;
+}
+.collections a:hover { border-color: var(--gold); }
+
+.why-list {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.why-list li {
+  position: relative;
+  padding: 16px 18px 16px 44px;
+  background: #FFFDF8;
+  border: 1px solid var(--gold-line);
+  border-radius: 14px;
+  color: var(--green);
+  font-size: 15.5px;
+}
+.why-list li::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.explore { padding: 8px 0 56px; }
+.explore .section-title { margin-bottom: 10px; }
+.explore p { margin: 0 0 18px; font-size: 16px; color: #33453F; }
