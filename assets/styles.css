@@ -672,3 +672,11 @@ a:focus-visible, .btn:focus-visible {
   letter-spacing: 0.04em;
   color: #D8CFB8;
 }
+
+.about .about-sign {
+  margin-top: 18px;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 1.12rem;
+  color: var(--green);
+}
