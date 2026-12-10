@@ -680,3 +680,8 @@ a:focus-visible, .btn:focus-visible {
   font-size: 1.12rem;
   color: var(--green);
 }
+
+/* four products: 2 x 2 instead of a lone card under a three-column row */
+@media (min-width: 960px) {
+  .grid.grid--2 { grid-template-columns: repeat(2, 1fr); }
+}
