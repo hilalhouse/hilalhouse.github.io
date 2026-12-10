@@ -763,7 +763,7 @@ code { background: rgba(11, 50, 43, 0.07); padding: 1px 5px; border-radius: 5px;
   .nav-link { display: inline; }
   .section { padding: 72px 0; }
   .hero { padding: 76px 0 84px; }
-  .steps { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .steps { grid-template-columns: repeat(4, 1fr); gap: 16px; }
   .trust-grid { grid-template-columns: 1.2fr 1fr; align-items: start; gap: 40px; }
   .product-top { grid-template-columns: 1.15fr 1fr; gap: 34px; align-items: start; }
   .product-body { grid-template-columns: 1.5fr 1fr; gap: 40px; }
@@ -840,3 +840,54 @@ code { background: rgba(11, 50, 43, 0.07); padding: 1px 5px; border-radius: 5px;
 .breakdown th { width: 38%; color: var(--green); font-weight: 600; white-space: nowrap; }
 .breakdown td { color: var(--ink-soft); }
 .breakdown tr:last-child th, .breakdown tr:last-child td { border-bottom: 1px solid var(--gold-line); }
+
+/* --- official brand copy blocks (Dec 2026) --- */
+.collections {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.collections li { margin: 0; }
+.collections a {
+  display: inline-block;
+  padding: 9px 16px;
+  border: 1px solid var(--gold-line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--green);
+  font-size: 14.5px;
+  text-decoration: none;
+}
+.collections a:hover { border-color: var(--gold); }
+
+.why-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.why-list li {
+  position: relative;
+  padding: 16px 18px 16px 44px;
+  background: var(--card);
+  border: 1px solid var(--gold-line);
+  border-radius: var(--radius-sm);
+  color: var(--green);
+  font-size: 15.5px;
+}
+.why-list li::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: var(--gold);
+}
