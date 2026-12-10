@@ -641,7 +641,7 @@ a:focus-visible, .btn:focus-visible {
   .price-now { font-size: 1.45rem; }
   .btn { min-height: 50px; font-size: 16px; padding: 14px 20px; }
   .card-buy .btn { width: 100%; justify-content: center; }
-  .card-media img { aspect-ratio: 4 / 3; object-fit: cover; }
+  .card-media img { aspect-ratio: 16 / 9; object-fit: cover; }
   .hero-trust { font-size: 14.5px; }
   .qa summary { font-size: 17px; padding: 18px 0; }
   .social-link { min-height: 48px; }
