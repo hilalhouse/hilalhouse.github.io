@@ -309,9 +309,9 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.0
 /* ---------- price ---------- */
 
 .price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 0; }
-.price-now { font-family: var(--display); font-size: 1.35rem; color: var(--green); }
+.price-now { font-family: var(--sans); font-size: 1.35rem; font-weight: 700; color: var(--green); }
 .price-lg .price-now { font-size: 2rem; }
-.price-was { color: var(--muted); font-size: 0.95rem; }
+.price-was { font-family: var(--sans); color: var(--muted); font-size: 0.95rem; }
 .price-note { font-size: 12.5px; color: #8A6F2A; background: rgba(214, 168, 63, 0.13); border-radius: 999px; padding: 3px 9px; }
 
 /* ---------- steps ---------- */
